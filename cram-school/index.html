@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>補習班管理系統</title>
+<meta name="claude:search" content="一對二補習班管理系統的作品展示版。學員購買堂數、自己選科目，管理端安排老師和時間，每堂最多兩位學生。也能管理老師可教科目、點名扣堂、讀取手寫值班表照片、講師打卡、管理端帳號登入、繳費，從 PDF 匯入學生，處理代課補課與分期退費對帳、預警流失風險、看續報率等經營指標，並用 SQL 查詢內建的 SQLite 資料庫。版面像紙本班表，淡藍色細格線，內容全是虛構資料。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>補習班管理系統<span id="end"></span></h1>
+    <nav id="nav" aria-label="主選單">
+      <a class="adm" href="#home">班表</a><a class="adm" href="#alerts">警示</a><a class="adm" href="#duty">值班表</a><a class="adm" href="#students">學生</a><a class="adm" href="#teachers">老師</a><a class="adm" href="#schedule">排課</a><a class="adm" href="#changes">異動單</a><a class="adm" href="#attendance">點名</a><a class="adm" href="#clock">打卡</a><a class="adm" href="#salary">薪水</a><a class="adm" href="#payments">帳務</a><a class="adm" href="#kpi">指標</a><a class="adm" href="#database">資料庫</a><a class="stu first" href="#portal">學員端</a><a class="stu" href="#teacher">講師端</a><button class="adm out" data-act="alogout">登出</button><a class="back" href="#home">回管理端</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap"><p>正在開啟資料庫…</p></main>
+<footer class="wrap">作品展示版，所有人名、電話與地址都是虛構。資料只存在這個瀏覽器，請勿輸入真實個資。</footer>
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+<div id="toast" role="status" popover="manual"></div>
+<script src="vendor/sql.js"></script>
+<script src="vendor/read-excel-file.js"></script>
+<script src="db.js"></script>
+<script src="sheet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
